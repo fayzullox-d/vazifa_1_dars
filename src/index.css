@@ -1,0 +1,48 @@
+/** @format */
+
+:root {
+  --cyan: #2acfcf;
+  --cyan-hover: #9be3e2;
+  --dark-violet: #3b3054;
+  --gray: #bfbfbf;
+  --grayish-violet: #9e9aa7;
+  --light-bg: #eff1f7;
+  --very-dark-blue: #35323e;
+  --very-dark-violet: #232127;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  color: var(--very-dark-blue);
+  background-color: var(--white);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  background: none;
+}
